@@ -6,7 +6,7 @@
 
 	let showBlip = $state(false);
 
-	const currentVersion = '3';
+	const currentVersion = 'v 49.17';
 
 	$effect(() => {
 		const lastSeenVersion = localStorage.getItem('lastSeenVersion');
@@ -40,6 +40,19 @@
 	<div class="update-menu">
 		<div class="update-content">
 			<button class="close-btn" onclick={() => toggleMenu()}>×</button>
+			<h4>
+				Update <span><i>v 49.17</i>&nbsp;</span><small style="font-size: x-small;"
+					><i> 30-Nov</i>
+				</small>
+			</h4>
+			<ul>
+				<li>Thank you so much for your continuous support</li>
+				<li>
+					The recipes have been updated to the latest, the version from now on I will be using will
+					follow the game's version as well so you are able to follow up how up-to-date the website
+					is, Happy Riding!
+				</li>
+			</ul>
 			<h4>
 				Update <span><i>v 3</i>&nbsp;</span><small style="font-size: x-small;"
 					><i> 15-Aug</i>
